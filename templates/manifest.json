@@ -1,0 +1,11 @@
+{
+  "version": "2026.12.1",
+  "templates": [
+    {"path": "cves/cve-2024-27956.yaml", "sha256": ""},
+    {"path": "cves/cve-2021-44228.yaml", "sha256": ""},
+    {"path": "exposures/git-head.yaml", "sha256": ""},
+    {"path": "exposures/env.yaml", "sha256": ""},
+    {"path": "exposures/phpinfo.yaml", "sha256": ""},
+    {"path": "cms/wp-user-enum.yaml", "sha256": ""}
+  ]
+}

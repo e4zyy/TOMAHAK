@@ -1,0 +1,13 @@
+id: exposure-phpinfo
+info:
+  name: phpinfo() disclosure
+  severity: medium
+requests:
+  - method: GET
+    path: ["{{BaseURL}}/phpinfo.php", "{{BaseURL}}/info.php"]
+    matchers-condition: and
+    matchers:
+      - type: status
+        status: [200]
+      - type: word
+        words: ["PHP Version", "php.ini"]

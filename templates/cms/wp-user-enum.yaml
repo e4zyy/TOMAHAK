@@ -1,0 +1,13 @@
+id: wp-user-enum
+info:
+  name: WordPress REST user enumeration
+  severity: medium
+requests:
+  - method: GET
+    path: ["{{BaseURL}}/wp-json/wp/v2/users"]
+    matchers-condition: and
+    matchers:
+      - type: status
+        status: [200]
+      - type: word
+        words: ["\"slug\":"]
